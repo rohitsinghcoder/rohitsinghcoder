@@ -8,7 +8,7 @@ Independent developer building offline-capable Android & desktop apps, AI-powere
   - Unsigned Windows x64 installer (`MurmurSetup-0.4.0.exe`) with published `SHA256SUMS.txt` for Windows 10 (1809+) and Windows 11. No native ARM64 release binary is attached (source setup supports x64 and ARM64).
   - Runs offline English speech recognition on CPU with NVIDIA Parakeet TDT 0.6B v2 via `sherpa-onnx`, plus optional user-configured Gemini or Groq cloud modes (cloud modes send audio and vocabulary to the selected provider).
 - **Android — [Download v3.0-beta.21 (signed arm64 beta APK)](https://github.com/rohitsinghcoder/Murmur/releases/tag/v3.0-beta.21)** · [Beta branch (`codex/android-beta`)](https://github.com/rohitsinghcoder/Murmur/tree/codex/android-beta) · [Report a bug or idea](https://github.com/rohitsinghcoder/Murmur/issues/new/choose)
-  - Signed arm64 prerelease APK (`com.murmur.app.beta`, coexists with Murmur 2.1 on `main`) with published `SHA256SUMS.txt` for Android 10+. Physical-device testing is ongoing.
+  - Signed arm64 prerelease APK (`com.murmur.app.beta`, coexists with Murmur 2.1 on `main`) with published `SHA256SUMS.txt` for Android 10+. Physical-device testing is pending; arm64 device feedback is welcome.
   - Dictate via the `Murmur Voice` keyboard or the `Quick Dictate` Quick Settings tile without an Accessibility service. Includes CPU-only English offline recognition (downloadable in Settings) and optional Gemini or Groq keys.
   - The optional Snapdragon QNN runtime and Murmur Key companion (`com.murmur.snap`) are separate experimental developer builds excluded from the public beta APK.
 
