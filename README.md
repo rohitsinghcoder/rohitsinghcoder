@@ -35,9 +35,11 @@ Select a project to open its screenshots and the story behind it.
   <br>
   <a href="https://rohit-singh-dev.vercel.app/#project/Pinned"><img src="showcase/Pinned.webp" width="49%" alt="Pinned — Keep reminders in the Android notification shade until they’re done."></a>
   <a href="https://rohit-singh-dev.vercel.app/#project/opsforge"><img src="showcase/opsforge.webp" width="49%" alt="OpsForge — Explore a 3D studio portfolio and try code in the browser."></a>
+  <br>
+  <a href="https://rohit-singh-dev.vercel.app/#project/modelbench"><img src="showcase/modelbench.webp" width="99%" alt="ModelBench — Custom AI leaderboards, benchmark comparisons and cost charts"></a>
 </p>
 
-[**Browse all 12 projects by category ↗**](https://rohit-singh-dev.vercel.app/#projects)
+[**Browse all 13 projects by category ↗**](https://rohit-singh-dev.vercel.app/#projects)
 
 ## Try Murmur
 
@@ -66,5 +68,7 @@ I built Murmur to dictate directly into other apps. English recognition can run 
 - [**Flick**](https://github.com/rohitsinghcoder/joyride/tree/flick) · Guide mode and screen-sharing controls for an Android voice assistant.
 - [**Pinned**](https://github.com/rohitsinghcoder/Pinned) · Keep reminders in the Android notification shade until they’re done.
 - [**OpsForge**](https://github.com/rohitsinghcoder/opsforge) · Explore a 3D studio portfolio and try code in the browser.
+
+[**Open ModelBench ↗**](https://modelbench-v2.vercel.app/) · Compare up to five AI models or share a leaderboard with your own benchmark weights. The app is public and its source is private.
 
 Phone Agents and HealthLab are private projects. Their galleries show the interfaces, with synthetic readings in HealthLab.
