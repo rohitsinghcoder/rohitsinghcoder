@@ -5,9 +5,11 @@
   </picture>
 </a>
 
-### Rohit Singh · AI enthusiast · developer · e/acc
+### A developer at heart. A believer in e/acc.
 
-I’ve followed large language models since GPT‑3.5. I still get excited on release day. With every new model, I go back to the ideas I couldn’t get working before. Lately I’ve been especially fascinated by AI’s progress in mathematical reasoning, from graduate-level exercises to open problems.
+I’m Rohit, an **AI enthusiast** and independent developer. I’ve followed LLMs since GPT‑3.5. I’m especially fascinated by how far AI has come in mathematics, from graduate-level exercises to tackling open problems.
+
+My favorite part of a new release is revisiting an idea I had to set aside and realizing I can finally build it. Here are a few of those ideas, from offline dictation to a reader that syncs charts with narration.
 
 **[Play with the particle sculpture ↗](https://rohit-singh-dev.vercel.app/)** · [Read my field notes](https://rohit-singh-dev.vercel.app/#about) · [Get in touch](https://rohit-singh-dev.vercel.app/#contact)
 
