@@ -1,50 +1,68 @@
-# Hi, I'm Rohit Singh
+<a href="https://rohit-singh-dev.vercel.app/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="showcase/portfolio-still.webp">
+    <img width="100%" src="showcase/portfolio.webp" alt="Rohit Singh — AI enthusiast, developer, e/acc. Visit my interactive portfolio.">
+  </picture>
+</a>
 
-Independent developer building offline-capable Android & desktop apps, AI-powered reading tools, and real-time web apps.
+### Rohit Singh · AI enthusiast · developer · e/acc
 
-[**Explore my portfolio**](https://rohit-singh-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rohit-singh-116256261/)
+I’ve followed large language models since GPT‑3.5. I still get excited on release day. With every new model, I go back to the ideas I couldn’t get working before. Lately I’ve been especially fascinated by AI’s progress in mathematical reasoning, from graduate-level exercises to open problems.
+
+**[Play with the particle sculpture ↗](https://rohit-singh-dev.vercel.app/)** · [Read my field notes](https://rohit-singh-dev.vercel.app/#about) · [Get in touch](https://rohit-singh-dev.vercel.app/#contact)
+
+## Projects
+
+Select a project to open its screenshots and the story behind it.
 
 <p align="center">
-  <a href="https://rohit-singh-dev.vercel.app/#project/murmur-desktop"><img src="showcase/murmur-desktop.webp" width="48%" alt="Murmur Desktop"></a>
-  <a href="https://rohit-singh-dev.vercel.app/#project/folio-voice"><img src="showcase/folio-voice.webp" width="48%" alt="Folio Voice"></a>
-  <a href="https://rohit-singh-dev.vercel.app/#project/ltpo165"><img src="showcase/ltpo165.webp" width="48%" alt="LTPO 165"></a>
-  <a href="https://rohit-singh-dev.vercel.app/#project/termux-agent-sessions"><img src="showcase/termux-agent-sessions.webp" width="48%" alt="Termux Agent Sessions"></a>
-  <a href="https://rohit-singh-dev.vercel.app/#project/termux-agent-alerts"><img src="showcase/termux-agent-alerts.webp" width="48%" alt="Termux Agent Alerts"></a>
-  <a href="https://rohit-singh-dev.vercel.app/#project/stream-chat"><img src="showcase/stream-chat.webp" width="48%" alt="Stream Chat"></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/murmur-desktop"><img src="showcase/murmur-desktop.webp" width="49%" alt="Murmur Desktop — Hold Right Ctrl, speak, and release to type in a Windows app."></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/Murmur"><img src="showcase/Murmur.webp" width="49%" alt="Murmur for Android — Dictate into Android apps with local or cloud speech recognition."></a>
+  <br>
+  <a href="https://rohit-singh-dev.vercel.app/#project/folio-voice"><img src="showcase/folio-voice.webp" width="49%" alt="Folio Voice — Listen to articles and papers while the text and figures follow along."></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/ltpo165"><img src="showcase/ltpo165.webp" width="49%" alt="LTPO 165 — Control the OnePlus 15 display refresh rate without root access."></a>
+  <br>
+  <a href="https://rohit-singh-dev.vercel.app/#project/termux-agent-sessions"><img src="showcase/termux-agent-sessions.webp" width="49%" alt="Termux Agent Sessions — Run multiple coding agents independently on an Android phone."></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/termux-agent-alerts"><img src="showcase/termux-agent-alerts.webp" width="49%" alt="Termux Agent Alerts — Get an Android notification when a coding agent needs attention."></a>
+  <br>
+  <a href="https://rohit-singh-dev.vercel.app/#project/stream-chat"><img src="showcase/stream-chat.webp" width="49%" alt="Stream Chat — Private watch parties with shared playback, live chat, and video calls."></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/phone-agents"><img src="showcase/phone-agents.webp" width="49%" alt="Phone Agents — Launch and manage coding agents from one Android dashboard."></a>
+  <br>
+  <a href="https://rohit-singh-dev.vercel.app/#project/healthlab"><img src="showcase/healthlab.webp" width="49%" alt="HealthLab — Explore sleep, heart rate, and activity data in one Android app."></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/joyride"><img src="showcase/joyride.webp" width="49%" alt="Flick — Guide mode and screen-sharing controls for an Android voice assistant."></a>
+  <br>
+  <a href="https://rohit-singh-dev.vercel.app/#project/Pinned"><img src="showcase/Pinned.webp" width="49%" alt="Pinned — Keep reminders in the Android notification shade until they’re done."></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/opsforge"><img src="showcase/opsforge.webp" width="49%" alt="OpsForge — Explore a 3D studio portfolio and try code in the browser."></a>
 </p>
 
-## Try Murmur (Current Releases)
+[**Browse all 12 projects by category ↗**](https://rohit-singh-dev.vercel.app/#projects)
 
-- **Windows Desktop — [Download v0.4.0 (unsigned Windows x64 installer)](https://github.com/rohitsinghcoder/murmur-desktop/releases/tag/v0.4.0)** · [Watch the 16.7-second interface tour](https://github.com/rohitsinghcoder/murmur-desktop/releases/download/v0.4.0/Murmur-Desktop-Tour.mp4) · [Report a bug or idea](https://github.com/rohitsinghcoder/murmur-desktop/issues/new/choose)
-  - Unsigned Windows x64 installer (`MurmurSetup-0.4.0.exe`) with published `SHA256SUMS.txt` for Windows 10 (1809+) and Windows 11. No native ARM64 release binary is attached (source setup supports x64 and ARM64).
-  - Runs offline English speech recognition on CPU with NVIDIA Parakeet TDT 0.6B v2 via `sherpa-onnx`, plus optional user-configured Gemini or Groq cloud modes (cloud modes send audio and vocabulary to the selected provider).
-- **Android — [Download v3.0-beta.21 (signed arm64 beta APK)](https://github.com/rohitsinghcoder/Murmur/releases/tag/v3.0-beta.21)** · [Beta branch (`codex/android-beta`)](https://github.com/rohitsinghcoder/Murmur/tree/codex/android-beta) · [Report a bug or idea](https://github.com/rohitsinghcoder/Murmur/issues/new/choose)
-  - Signed arm64 prerelease APK (`com.murmur.app.beta`, coexists with Murmur 2.1 on `main`) with published `SHA256SUMS.txt` for Android 10+. Physical-device testing is pending; arm64 device feedback is welcome.
-  - Dictate via the `Murmur Voice` keyboard or the `Quick Dictate` Quick Settings tile without an Accessibility service. Includes CPU-only English offline recognition (downloadable in Settings) and optional Gemini or Groq keys.
-  - The optional Snapdragon QNN runtime and Murmur Key companion (`com.murmur.snap`) are separate experimental developer builds excluded from the public beta APK.
+## Try Murmur
 
-[![Murmur Desktop showing the offline engine, Right Ctrl shortcut, and sample dictations](https://github.com/rohitsinghcoder/murmur-desktop/blob/v0.4.0/docs/murmur-home.png?raw=true)](https://github.com/rohitsinghcoder/murmur-desktop/blob/v0.4.0/docs/murmur-home.png)
+[Windows releases](https://github.com/rohitsinghcoder/murmur-desktop/releases) · [Android beta releases](https://github.com/rohitsinghcoder/Murmur/releases) · [Watch the 17-second desktop tour](https://github.com/rohitsinghcoder/murmur-desktop/releases/download/v0.4.0/Murmur-Desktop-Tour.mp4)
 
-*Murmur Desktop `v0.4.0` screenshot and [interface tour](https://github.com/rohitsinghcoder/murmur-desktop/releases/download/v0.4.0/Murmur-Desktop-Tour.mp4) use sample dictation history.*
+I built Murmur to dictate directly into other apps. English recognition can run on your CPU after the model download. Optional cloud modes send audio to the provider you choose.
 
-## Open Source Projects
+<details>
+<summary>Installation notes and feedback</summary>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**Folio Voice**](https://github.com/rohitsinghcoder/folio-voice) | Interactive visual article reader turning AI research blogs & long-form posts into studio-grade Gemini TTS narration with millisecond word sync & live-synced charts ([Live App](https://folio-voice-six.vercel.app)) | Next.js 15 · React 19 · Gemini TTS · Neon Postgres · Cloudflare Browser Rendering · Clerk |
-| [**Stream Chat**](https://github.com/rohitsinghcoder/stream-chat) | Private sub-50ms synchronized screening rooms with live chat & Discord-style WebRTC voice/video channels ([Live Demo](https://stream-chat.rohitsinghten.workers.dev)) | Cloudflare Workers · Durable Objects · D1 · React 19 · Hono · WebRTC |
-| [**Murmur**](https://github.com/rohitsinghcoder/Murmur) | Offline CPU & optional cloud voice typing for Android — floating bubble on `main` (2.1), and voice keyboard, Quick Dictate & optional Live Alerts in the [signed arm64 `v3.0-beta.21` prerelease](https://github.com/rohitsinghcoder/Murmur/releases/tag/v3.0-beta.21) (CPU-only English offline; experimental QNN and Murmur Key companion are separate developer builds) | Kotlin · Android · sherpa-onnx · NVIDIA Nemotron · Gemini · Groq |
-| [**Murmur Desktop**](https://github.com/rohitsinghcoder/murmur-desktop) | Offline CPU & optional cloud voice typing for Windows — hold Right Ctrl, speak, release, with dictionary, snippets & Voice-Edit ([unsigned x64 `v0.4.0` installer](https://github.com/rohitsinghcoder/murmur-desktop/releases/tag/v0.4.0), [tour](https://github.com/rohitsinghcoder/murmur-desktop/releases/download/v0.4.0/Murmur-Desktop-Tour.mp4); source setup for x64 & ARM64) | Python · Windows · sherpa-onnx · NVIDIA Parakeet & Nemotron · Gemini · Groq |
-| [**Pinned**](https://github.com/rohitsinghcoder/Pinned) | Minimal 100% offline Android app that pins reminders in your notification shade until done — zero internet permission, zero third-party deps ([APK](https://github.com/rohitsinghcoder/Pinned/releases/latest)) | Kotlin · Jetpack Compose · Material 3 |
-| [**OpsForge / Gem**](https://github.com/rohitsinghcoder/opsforge) | Interactive 3D studio portfolio with blueprint diagnostics, AI code playground, command palette & Convex analytics ([Live Demo](https://gem-one-iota.vercel.app)) | React 19 · React Three Fiber · Framer Motion · Convex · Clerk · Gemini |
+- **Windows** · The [v0.4.0 installer](https://github.com/rohitsinghcoder/murmur-desktop/releases/tag/v0.4.0) is unsigned and targets Windows 10 (1809+) and 11 on x64. The source also supports ARM64. [Report an issue](https://github.com/rohitsinghcoder/murmur-desktop/issues/new/choose).
+- **Android** · The [arm64 beta](https://github.com/rohitsinghcoder/Murmur/releases/tag/v3.0-beta.28) installs alongside the original app. Use the voice keyboard or Quick Dictate tile. [Beta source](https://github.com/rohitsinghcoder/Murmur/tree/codex/android-beta) · [Report an issue](https://github.com/rohitsinghcoder/Murmur/issues/new/choose).
+- Both releases include checksums. The desktop tour uses sample dictation history.
 
-## Focus Areas
+</details>
 
-- **Offline-capable & hybrid voice software** — On-device CPU speech recognition, optional user-configured cloud providers, and local-first Android utilities
-- **AI-native audio & reading tools** — TTS narration, word-level alignment, synced visual extraction, mobile-first PWAs
-- **Real-time edge systems** — Cloudflare Workers, SQLite Durable Objects, WebSockets, WebRTC
-- **Mobile & desktop polish** — Kotlin/Jetpack Compose, Python desktop utilities, responsive web interfaces
+## Source code
 
----
+- [**Murmur Desktop**](https://github.com/rohitsinghcoder/murmur-desktop) · Hold Right Ctrl, speak, and release to type in a Windows app.
+- [**Murmur for Android**](https://github.com/rohitsinghcoder/Murmur) · Dictate into Android apps with local or cloud speech recognition.
+- [**Folio Voice**](https://github.com/rohitsinghcoder/folio-voice) · Listen to articles and papers while the text and figures follow along.
+- [**LTPO 165**](https://github.com/rohitsinghcoder/ltpo165) · Control the OnePlus 15 display refresh rate without root access.
+- [**Termux Agent Sessions**](https://github.com/rohitsinghcoder/termux-agent-sessions) · Run multiple coding agents independently on an Android phone.
+- [**Termux Agent Alerts**](https://github.com/rohitsinghcoder/termux-agent-alerts) · Get an Android notification when a coding agent needs attention.
+- [**Stream Chat**](https://github.com/rohitsinghcoder/stream-chat) · Private watch parties with shared playback, live chat, and video calls.
+- [**Flick**](https://github.com/rohitsinghcoder/joyride/tree/flick) · Guide mode and screen-sharing controls for an Android voice assistant.
+- [**Pinned**](https://github.com/rohitsinghcoder/Pinned) · Keep reminders in the Android notification shade until they’re done.
+- [**OpsForge**](https://github.com/rohitsinghcoder/opsforge) · Explore a 3D studio portfolio and try code in the browser.
 
-All original projects above are MIT-licensed — issues, ideas, and pull requests are welcome.
+Phone Agents and HealthLab are private projects. Their galleries show the interfaces, with synthetic readings in HealthLab.
