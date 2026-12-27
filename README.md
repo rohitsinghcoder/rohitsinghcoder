@@ -1,11 +1,11 @@
 <a href="https://rohit-singh-dev.vercel.app/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="showcase/portfolio-still.webp">
-    <img width="100%" src="showcase/portfolio.webp" alt="Rohit Singh — AI enthusiast, developer, e/acc. Visit my interactive portfolio.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/rohitsinghcoder/rohitsinghcoder/raw/dd5a044bdc2aa089b51c568ec49beb406f8bd566/showcase/portfolio-still.webp">
+    <img width="100%" src="https://github.com/rohitsinghcoder/rohitsinghcoder/raw/dd5a044bdc2aa089b51c568ec49beb406f8bd566/showcase/portfolio.webp" alt="Rohit Singh — AI enthusiast, developer, e/acc. Visit my interactive portfolio.">
   </picture>
 </a>
 
-### A developer at heart. A believer in e/acc.
+### A developer at heart.
 
 I’m Rohit, an **AI enthusiast** and independent developer. I’ve followed LLMs since GPT‑3.5. I’m especially fascinated by how far AI has come in mathematics, from graduate-level exercises to tackling open problems.
 
