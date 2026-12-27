@@ -2,6 +2,17 @@
 
 Independent developer building offline-capable Android & desktop apps, AI-powered reading tools, and real-time web apps.
 
+[**Explore my portfolio**](https://rohit-singh-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rohit-singh-116256261/)
+
+<p align="center">
+  <a href="https://rohit-singh-dev.vercel.app/#project/murmur-desktop"><img src="showcase/murmur-desktop.webp" width="48%" alt="Murmur Desktop"></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/folio-voice"><img src="showcase/folio-voice.webp" width="48%" alt="Folio Voice"></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/ltpo165"><img src="showcase/ltpo165.webp" width="48%" alt="LTPO 165"></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/termux-agent-sessions"><img src="showcase/termux-agent-sessions.webp" width="48%" alt="Termux Agent Sessions"></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/termux-agent-alerts"><img src="showcase/termux-agent-alerts.webp" width="48%" alt="Termux Agent Alerts"></a>
+  <a href="https://rohit-singh-dev.vercel.app/#project/stream-chat"><img src="showcase/stream-chat.webp" width="48%" alt="Stream Chat"></a>
+</p>
+
 ## Try Murmur (Current Releases)
 
 - **Windows Desktop — [Download v0.4.0 (unsigned Windows x64 installer)](https://github.com/rohitsinghcoder/murmur-desktop/releases/tag/v0.4.0)** · [Watch the 16.7-second interface tour](https://github.com/rohitsinghcoder/murmur-desktop/releases/download/v0.4.0/Murmur-Desktop-Tour.mp4) · [Report a bug or idea](https://github.com/rohitsinghcoder/murmur-desktop/issues/new/choose)
