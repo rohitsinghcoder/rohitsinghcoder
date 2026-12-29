@@ -41,34 +41,22 @@ Select a project to open its screenshots and the story behind it.
 
 [**Browse all 13 projects by category ↗**](https://rohit-singh-dev.vercel.app/#projects)
 
-## Try Murmur
+## Repositories
 
-[Windows releases](https://github.com/rohitsinghcoder/murmur-desktop/releases) · [Android beta releases](https://github.com/rohitsinghcoder/Murmur/releases) · [Watch the 17-second desktop tour](https://github.com/rohitsinghcoder/murmur-desktop/releases/download/v0.4.0/Murmur-Desktop-Tour.mp4)
+| Project | Stack | What it does | Links |
+| :--- | :--- | :--- | :--- |
+| [**Murmur Desktop**](https://github.com/rohitsinghcoder/murmur-desktop) | Python · Qt · sherpa-onnx | Hold Right Ctrl, speak, and release to type in any Windows app (local Parakeet/Nemotron or Gemini/Groq). | [Source](https://github.com/rohitsinghcoder/murmur-desktop) · [Releases](https://github.com/rohitsinghcoder/murmur-desktop/releases) |
+| [**Murmur for Android**](https://github.com/rohitsinghcoder/Murmur) | Kotlin · Compose · sherpa-onnx | Dictate into Android apps via voice keyboard, Quick Settings tile, or floating bubble (offline & cloud). | [Source](https://github.com/rohitsinghcoder/Murmur) · [Releases](https://github.com/rohitsinghcoder/Murmur/releases) |
+| [**Folio Voice**](https://github.com/rohitsinghcoder/folio-voice) | Next.js · TypeScript · Gemini TTS | Listen to articles and papers with millisecond word highlighting and live-synced charts & figures. | [Source](https://github.com/rohitsinghcoder/folio-voice) · [Android](https://github.com/rohitsinghcoder/folio-voice/releases) |
+| [**LTPO 165**](https://github.com/rohitsinghcoder/ltpo165) | Java · Android · ColorOS VRR | Rootless 165/144 Hz ↔ 1 Hz dynamic refresh-rate controller and local battery monitor for OnePlus 15. | [Source](https://github.com/rohitsinghcoder/ltpo165) · [Releases](https://github.com/rohitsinghcoder/ltpo165/releases) |
+| [**Phone Agents**](https://github.com/rohitsinghcoder/phone-agents) | Java · Python · Termux · tmux | Zero-dependency Android launcher, Quick Settings tiles, and shortcuts for local coding agents in Termux. | [Source](https://github.com/rohitsinghcoder/phone-agents) |
+| [**Termux Agent Sessions**](https://github.com/rohitsinghcoder/termux-agent-sessions) | Python · tmux · Unix Sockets | Run Antigravity, Codex CLI, and Claude Code in isolated Termux tmux sessions with shared wake-lock tracking. | [Source](https://github.com/rohitsinghcoder/termux-agent-sessions) |
+| [**Termux Agent Alerts**](https://github.com/rohitsinghcoder/termux-agent-alerts) | Python · Java · Termux:API | Android reply-preview notifications, foreground silence, per-chat snooze, and tap-to-jump for Termux agents. | [Source](https://github.com/rohitsinghcoder/termux-agent-alerts) · [Releases](https://github.com/rohitsinghcoder/termux-agent-alerts/releases) |
+| [**Stream Chat**](https://github.com/rohitsinghcoder/stream-chat) | React · Cloudflare Workers · WebRTC | Private synchronized watch parties with live chat, WebRTC voice/video channels, and five handcrafted themes. | [Source](https://github.com/rohitsinghcoder/stream-chat) · [Live](https://stream-chat.rohitsinghten.workers.dev) |
+| [**Flick**](https://github.com/rohitsinghcoder/joyride/tree/flick) | Kotlin · WebRTC · QuickJS | Experimental Android Skydive client based on `fundotinc/joyride`, adding Guide mode and black-screen safety guards. | [Source](https://github.com/rohitsinghcoder/joyride/tree/flick) · [Releases](https://github.com/rohitsinghcoder/joyride/releases) |
+| [**Pinned**](https://github.com/rohitsinghcoder/Pinned) | Kotlin · Compose · Material 3 | Offline Android app that keeps reminders pinned in the notification shade until done — zero internet permission. | [Source](https://github.com/rohitsinghcoder/Pinned) · [Releases](https://github.com/rohitsinghcoder/Pinned/releases) |
+| [**OpsForge**](https://github.com/rohitsinghcoder/opsforge) | React · Three.js · Convex · Sandpack | Interactive 3D studio showcase with an orbital navigator, particle forge, in-browser playground, and Gemini assistant. | [Source](https://github.com/rohitsinghcoder/opsforge) · [Live](https://gem-one-iota.vercel.app) |
+| [**ModelBench**](https://modelbench-v2.vercel.app/) | Next.js · TypeScript · Vercel Blob | Custom-weighted AI leaderboards, 5-model side-by-side comparisons, and multi-effort cost/accuracy Pareto charts. | [Live App ↗](https://modelbench-v2.vercel.app/) · *Private source* |
+| [**HealthLab**](https://rohit-singh-dev.vercel.app/#project/healthlab) | Kotlin · Compose · Health Connect | Offline-first Android dashboard unifying OnePlus Watch 2R / OHealth sleep & stress with Health Connect. | [Gallery ↗](https://rohit-singh-dev.vercel.app/#project/healthlab) · *Private source* |
 
-I built Murmur to dictate directly into other apps. English recognition can run on your CPU after the model download. Optional cloud modes send audio to the provider you choose.
-
-<details>
-<summary>Installation notes and feedback</summary>
-
-- **Windows** · The [v0.4.0 installer](https://github.com/rohitsinghcoder/murmur-desktop/releases/tag/v0.4.0) is unsigned and targets Windows 10 (1809+) and 11 on x64. The source also supports ARM64. [Report an issue](https://github.com/rohitsinghcoder/murmur-desktop/issues/new/choose).
-- **Android** · The [arm64 beta](https://github.com/rohitsinghcoder/Murmur/releases/tag/v3.0-beta.28) installs alongside the original app. Use the voice keyboard or Quick Dictate tile. [Beta source](https://github.com/rohitsinghcoder/Murmur/tree/codex/android-beta) · [Report an issue](https://github.com/rohitsinghcoder/Murmur/issues/new/choose).
-- Both releases include checksums. The desktop tour uses sample dictation history.
-
-</details>
-
-## Source code
-
-- [**Murmur Desktop**](https://github.com/rohitsinghcoder/murmur-desktop) · Hold Right Ctrl, speak, and release to type in a Windows app.
-- [**Murmur for Android**](https://github.com/rohitsinghcoder/Murmur) · Dictate into Android apps with local or cloud speech recognition.
-- [**Folio Voice**](https://github.com/rohitsinghcoder/folio-voice) · Listen to articles and papers while the text and figures follow along.
-- [**LTPO 165**](https://github.com/rohitsinghcoder/ltpo165) · Control the OnePlus 15 display refresh rate without root access.
-- [**Termux Agent Sessions**](https://github.com/rohitsinghcoder/termux-agent-sessions) · Run multiple coding agents independently on an Android phone.
-- [**Termux Agent Alerts**](https://github.com/rohitsinghcoder/termux-agent-alerts) · Get an Android notification when a coding agent needs attention.
-- [**Stream Chat**](https://github.com/rohitsinghcoder/stream-chat) · Private watch parties with shared playback, live chat, and video calls.
-- [**Flick**](https://github.com/rohitsinghcoder/joyride/tree/flick) · Guide mode and screen-sharing controls for an Android voice assistant.
-- [**Pinned**](https://github.com/rohitsinghcoder/Pinned) · Keep reminders in the Android notification shade until they’re done.
-- [**OpsForge**](https://github.com/rohitsinghcoder/opsforge) · Explore a 3D studio portfolio and try code in the browser.
-
-[**Open ModelBench ↗**](https://modelbench-v2.vercel.app/) · Compare up to five AI models or share a leaderboard with your own benchmark weights. The app is public and its source is private.
-
-Phone Agents and HealthLab are private projects. Their galleries show the interfaces, with synthetic readings in HealthLab.
+<sub>HealthLab gallery screenshots use synthetic demo data. All open-source projects are MIT-licensed unless noted otherwise.</sub>
